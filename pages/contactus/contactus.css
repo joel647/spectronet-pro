@@ -1,0 +1,632 @@
+/* general basic styles */
+*{
+  border: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+/* The general body */
+body{
+  background: url(/pages/images/wendemobg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: 100hv;
+  margin: 0;
+  backdrop-filter: blur(10px);
+    /* filter: drop-shadow(0.1px); */
+
+}
+
+/* navigations */
+.Gnav  {
+  display: flex;
+  justify-content: space-around;
+  align-content: center;  
+  padding: 11px;
+  background-color: #271c20f7;
+  backdrop-filter:blur(20%);
+  position: sticky;
+  z-index: 1;
+  top: 0;
+}
+
+/* navigations */
+.Gnav a{
+  text-decoration: none;
+  font-size: 18px;
+  color: #dec9c9;
+  text-transform: uppercase;
+  padding: 1.8px 13px 1.8px;
+  background-color:#775c4ea5;
+  border-radius: 8px;
+
+}
+
+.Gnav a:hover{
+  background-color:#775c4e3a;
+  border-right:1px solid rgb(194, 155, 78);
+  border-bottom:1.5px solid rgba(194, 155, 78, 0.397);
+}
+
+.firstnav{
+  margin: 0px 0px 0px 200px;
+}
+
+.secondnav{
+  margin: 0px 0px 0px 0px;
+
+}
+.firstnav a{
+  padding: 0px 10px 0px 10px;
+}
+
+.secondnav a{
+  padding: 0px 10px 0px 10px;
+}
+
+.secondnav{
+  margin: 0px 10px 0px 10px;
+
+}
+
+/* scroll-snap-type: y mandatory; */
+
+
+/* media quary for small mobiles  */
+@media (min-width:100px) and (max-width:300px) {
+  .body{
+      background-color: white;
+  }
+  .firstnav {
+      display: none;
+  }
+
+  .secondnav{
+      display: flex;
+      margin-right: 80px;
+      width: 120px;
+}
+
+}
+@media (min-width:423px) and (max-width:532px){
+  body{
+      background-color: white;
+  }
+
+  .firstnav{
+      display: none;
+  }
+
+
+}
+
+
+@media  (max-width:300px)  {
+
+ .firstnav{
+          display: none;
+
+ }
+
+  .Gnav{
+      display: flow-root;
+      /* margin-left: -7px; */
+      margin: auto;
+      padding: -19px;
+  }
+  
+  
+  .Gnav a{
+      font-size: 9px;
+      justify-content: center;
+
+
+  }
+
+
+
+  .secondnav{
+      margin-top: 5px;
+      margin-bottom: -7px;
+
+  }
+
+  .secondnav a{
+      margin: 0px 18px 0px;
+      font-size: 7px;
+      text-align: center;
+  }
+
+  .secondnav a:last-of-type{
+      padding-top: 3.5px;
+      /* background-color: black; */
+  }
+}
+
+@media (min-width:300px) and (max-width:600px)  {
+ 
+
+ .firstnav{
+          display: none;
+
+ }
+
+  .Gnav{
+      display: flow-root;
+      margin: auto;
+  }
+  
+  
+  .Gnav a{
+      font-size: 10px;
+      justify-content: center;
+  }
+
+  .secondnav{
+      margin-bottom: -7px;
+      margin-left: 20px;
+
+  }
+
+  .secondnav a{
+      margin: 0px 30px 4px;
+      font-size: 12px;
+      text-align: center;
+  }
+
+
+}
+@media  (min-width:790px) and (max-width:950px)  {
+  .Gnav{
+      display: flow-root;
+  }
+
+  .firstnav{
+      /* margin:8px; */
+      margin-left:270px ;
+      width:500px;
+  }
+
+  
+  .Gnav a{
+      font-size: 13px;
+      /* padding: -20px; */
+
+  }
+  .firstnav a{
+      margin: 0px 80px 0px;
+
+  }
+
+  .service{
+      margin-left: 15px;
+  }
+
+  .secondnav{
+      margin-top: 5px;
+      margin-left: 130px ;
+      width: 80%;
+  }
+
+  .secondnav a{
+      display:inline-flex ;     
+      justify-content: space-around;
+      margin: 0px 60px 0px;
+
+  }
+}
+
+@media  (min-width:572px) and (max-width:795px)  {
+
+
+  .service{
+      margin-bottom: -12px;
+  }
+
+  .Gnav{
+      display: list-item;
+      padding: 12px ;
+     
+  }
+  .firstnav{
+      width: 260px;
+      margin-left: 350px;
+  }
+
+
+  .secondnav a{
+      margin: 0px 50px 0px;
+      font-size: 13px;
+
+  }
+
+  .firstnav a{
+      margin: 0px 35px 0px;
+      font-size: 11px;
+
+  }
+}
+
+
+.box{
+  display: flex;
+  justify-content: space-around;
+}
+
+ @media (max-width:750px){
+
+  .box{
+    display: block;
+    margin: auto;
+  }
+  #firstContainer{
+    display: block;
+   }
+  #thirdContainer{
+    display: none;
+  }
+
+  .group{
+    display: block;
+  }
+  .contact-container{
+    margin: auto;
+  }
+  .groups div{
+    margin: 400px;
+  }
+
+ }
+
+
+ #firstContainer{
+  display: none;
+ } 
+.contact-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    display: subgrid;
+    box-shadow: 0 0px 0px rgba(0, 0, 0, 0.575);
+    width: 80%;
+    z-index: 1;
+    max-width: 400px;    
+    margin-top: 5%;
+    margin-bottom:5%;
+    background: linear-gradient(120deg,#271c201b, #191416 );
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    
+  }
+
+
+ 
+ .groups{
+  padding: 10px;
+  width: 200px;
+  margin:  20px 0px 0px;
+
+  border-radius: 12px;
+  /* border: 1px solid #008000; */
+  box-shadow: 0.7px 2px 0.7px #fefafa64;
+  background: linear-gradient(120deg,#271c201b, #191416 );
+
+ }
+
+ .group{
+  display: none;
+  padding: 10px;
+  width: 17%;
+  margin:  20px 0px 0px;
+  z-index: 2;
+  border-radius: 12px;
+  box-shadow: 0.7px 2px 0.7px #fefafa64;
+  background: linear-gradient(120deg,#271c201b, #191416 );
+
+ }
+ 
+ /* @media (max-width:750px){
+  .group{
+    display: block;
+    width: auto;
+    margin-bottom: 3%;
+    
+    
+  }
+
+
+  .groups{
+    display: none;
+  }
+ } */
+
+
+ @media (max-width:750px){
+     .groups{
+      justify-content: center;
+      margin: 0% 42% 0%;
+     }
+ }
+ 
+ @media (max-width:750px){
+    .groups{
+      justify-content: center;
+      margin: 0% 32% 0%;
+      position: absolute;
+      
+     }
+ }
+
+ #thirdContainer{
+  display: block;
+ }
+
+ .groups:hover{
+  transform: scale( 1.1);
+  border-radius:32px;
+  transition: 9sec  ease-in  reverse both;
+  transition-duration: 1s;
+ }
+
+ 
+ .groups div a{
+  text-decoration: none;
+  color: #fefafa8d;
+}
+
+  .groups div{
+    border: 1px solid #ffffff2b;
+    width: 170px; 
+    margin: 4px 5px 6px;
+    text-decoration: none;
+    box-shadow: 0.5px 1px 0.5px #fefafa98;
+    border-radius: 12px;
+    text-align: center;
+    padding: 5px;
+  }
+
+  .groups div:hover{
+    transform: scale(0.8, 0.8);
+    transition: 9sec  ease-in  reverse both;
+    transition-duration: 1s;
+  }
+
+  .groups:hover{
+    transform: scale( 1.1);
+    border-radius:32px;
+    transition: 9sec  ease-in  reverse both;
+    transition-duration: 1s;
+   }
+  
+   .group{
+    margin: 4% 14% 4%;
+   }
+   
+   .group div a{
+    text-decoration: none;
+    color: #fefafa8d;
+  }
+  
+    .group div{
+      border: 1px solid #ffffffa9;
+      width: 100px;
+      display: flex; 
+      margin: auto;
+      text-decoration: none;
+      box-shadow: 0.5px 1px 0.5px #fefafa98;
+      border-radius: 12px;
+      text-align: center;
+      padding: 5px;
+    }
+  
+    .group div:hover{
+      transform: scale(0.8, 0.8);
+      transition: 9sec  ease-in  reverse both;
+      transition-duration: 1s;
+    }
+  
+
+  .group3 a{
+    font-size: 14px;
+  }
+.contact-container  h2{
+    text-align: center;
+    padding-bottom: 20px;
+    color: #211108b6;
+    font-size: 30px;
+    text-shadow: 2.5px 2px 3px ;
+
+  }
+
+  .form-group {
+    display: flex;
+  }
+
+  #password{
+    width: 94%;
+  }
+  label {
+    display: block;
+    margin-bottom: 5px;
+  
+  }
+
+  input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 1.5px;
+    outline: none;
+    border-radius: 4.7px;
+    background: transparent;
+  }
+  input:hover{
+    border: 3.3px solid #61463846;
+  }
+
+  input,textarea{
+    border: 1px solid #ffffff00;
+    border-bottom: 2.5px solid #ffffffa9;
+  }
+
+  .textarea {
+    width: 100%;
+    max-width: 500px;     /* Prevents it from stretching too much */
+    min-height: 120px;    /* Good base height */
+    padding: 12px 16px;   /* Comfortable padding */
+    font-size: 1rem;      /* Readable text */
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    line-height: 1.5;
+
+    border: 1px solid #ccc;      /* Light border */
+    border-radius: 8px;          /* Smooth corners */
+    background-color: #fdfdfd;   /* Subtle background */
+    resize: vertical;            /* User can only resize vertically */
+
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.08);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  /* On focus */
+  textarea:focus {
+    outline: none;
+    border-color: #4A90E2;
+    box-shadow: 0 0 0 3px rgba(74,144,226,0.2);
+    background-color: #fff;
+  }
+
+  /* Placeholder styling */
+  textarea::placeholder {
+    color: #999;
+    font-style: italic;
+  }
+
+  /* Disabled state */
+  textarea:disabled {
+    background-color: #f3f3f3;
+    color: #777;
+    cursor: not-allowed;
+  }
+
+
+  input:focus-within{
+    border: 2px solid #ffffff34;
+  }
+  button {
+    width: 50%;
+    padding: 5px;
+    background:#35231af7;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 9px;
+    margin: 20px 80px 10px;
+  }
+
+
+  
+  button:hover {
+    background: #4f3426cb;
+    
+  }
+
+  .error {
+    color:#ffff ;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 10px 70px 0px;
+    text-align: center;
+    width: 200px;
+    letter-spacing: 5px;
+  }
+
+  #checkbox{
+    width: 12px;
+    margin-left: 13px; 
+  }
+
+  .form-group2{
+    display: flex;
+    align-items: center ;
+    justify-content: space-around;
+    color: #341313;
+    font-size: 14px;
+    margin-right:10px ;
+  }
+
+ .creatAccLink{
+    font-size: 21px;
+    margin-right: 35px;
+    border: 1px solid yellow;
+    border-radius:8px ;
+   
+    padding: 0px 12px 0px;
+    text-decoration: none;
+    font-size: 18px;
+    color: #341313;
+    text-transform: uppercase;
+    font-style:italic ;
+    border-radius: 8px;
+    
+
+ }
+
+
+.creatAcc{
+    margin-right: 20px;
+}
+
+ .creatAccLink:hover{
+    color: #000;
+    transform: rotate(360deg);
+    transition: 0.5s ease-in-out;
+    background-color: #21110811;
+ }
+
+
+  @media (min-width:412px) and (max-width:892px){
+      
+        
+         .service{
+            margin-bottom: 10px;
+         }
+         .secondnav{
+            width: 360px;
+            font-size: 2px;
+         }
+
+         .secondnav a{
+            font-size: 8px;
+         }
+         #secondContainer{
+            margin: auto;
+            margin-top: 30px;
+         }
+
+         .Gnav{
+            width: 100%;
+         }
+
+              .groups{
+          width: 70%;
+          margin:auto ;
+          letter-spacing: 7px;
+          margin-top: 40px;
+          position: relative;
+          margin-bottom: 60px;
+         }
+
+         .groups div{
+          width: 100%;
+         }
+  
+
+         #firstContainer{
+          display: block;
+         }
+
+         #thirdContainer{
+          display: none;
+         }
+ }

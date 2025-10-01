@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/pages/Dashboard/dashboard.css">    
+</head>
+
+<body>
+
+
+    <!-- generalboxng -->
+    <div class="box" id="box" >
+            <h1 id="welcomeMessage"></h1>
+        <div class="allD">    
+                   <button id="logoutBtn">Logout</button>
+                   <p id="tracsanction">Transactions </p>
+                <div id="span" >
+                                <p id="showBalance">Available balance</p>
+                                <p id="showBalanc">****</p><br>
+                            <div class="funding">
+                                <input type="text" required id="depositAmount" placeholder="Amount to deposit"> 
+                                <button class="tracHis" id="depositBtn">Deposit</button> <br>
+                                <input type="text" required id="withdrawAmount" placeholder="Amount to withdraw">
+                                <button class="tracHis" id="withdrawBtn">Withdraw</button>
+                            </div>
+                </div>
+                
+        </div>
+                          <ul class="ulHistory" id="history">  <li>sdlfhbcas;</li></ul>
+
+
+        <!-- service div -->
+
+        <div class="grid">
+            <div class="service" id="data-service">
+                <h2>Airtime</h2>
+                <button>
+                    <a onclick="purchaseLikes()" href="/pages/ourservices/airtime/airtime.html">Top up</a>
+                 
+                </button>
+
+            </div>
+
+            <div class="service" id="likes-service">
+                <h2>Data</h2>
+                <button>
+                    <a href="/pages/ourservices/data/data.html">Suscribe</a>
+                </button>
+
+            </div>
+
+            <div class="service" id="likes-service">
+                <h2>Electronics</h2>
+                <button  class="notAvailable">
+                    <span class="tooltiptext"></span>
+                    <a id="notAvailable"  href="">Recharge</a>
+
+                </button>
+            </div>
+
+             <div class="service" id="likes-service">
+                <h2>Scrathc card</h2>
+                <button class="notAvailable">
+                  <br>  <span class="tooltiptext">Unavaialable!</span> 
+                    <a id="notAvailable" onclick="notAvailable()" href=""></a>Check
+                        results</a>
+                </button>
+
+            </div>
+
+
+              
+
+           
+
+            <div class="service" id="likes-service">
+                <h2>Betano</h2>
+                <button  class="notAvailable" >
+                    <span class="tooltiptext">Unavaialable!</span>
+                    <a href="">Bet a win </a>
+                </button>
+            </div>
+
+
+
+            <div class="service" id="likes-service">
+                <h2>TV</h2>
+                <button  class="notAvailable" >
+                    <span class="tooltiptext">Unavaialable!</span>
+                    <a href="">Wath TV </a>
+                </button>
+            </div>
+
+
+            <div class="service" id="OtherServce">
+                <h2>Sportty bet</h2>
+                <button  class="notAvailable" id="notAvailable">
+                    <a onclick="purchaseAirtime()" href="/pages/about us/about us.html">fitness </a>
+                    <span class="tooltiptext">Tooltip text</span>
+
+                </button>
+            </div>
+
+            <div class="service" id="OtherServce">
+                <h2>Gym</h2> <br>
+                <button class="notAvailable" onclick="notAvailable()">
+                    <span class="tooltiptext">Unavaialable!</span>
+                    <a onclick="purchaseAirtime()" href="/pages/about us/about us.html">fitness </a>
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+    </div>
+    <script type="module" defer src="/pages/dashboard/dashboard.js"></script>
+
+
+</body>
+
+</html>
